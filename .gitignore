@@ -1,0 +1,19 @@
+# Java compiled files
+*.class
+
+# Build folders
+build/
+target/
+
+# Eclipse workspace
+.metadata/
+bin/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
